@@ -14,3 +14,5 @@
                      
 ![Module Setting](https://github.com/mostafa272/K2Useravatars/blob/master/back2.png)                 
                                          
+## Download                       
+https://www.codester.com/items/15239/k2-online-users-joomla-module
